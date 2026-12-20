@@ -23,7 +23,7 @@ Hyper-realistic vehicles, fighter jets and capital ships for **Minecraft 26.3 an
 
 > The B-2 Spirit, F-16 Block 60 and F-22 Raptor ship as one **Hypercar Aircraft** jar in both versions. The old standalone B-2, F-16 and F-22 releases are retired.
 
-**Flight chunk handling:** both flight mods include piloted-vehicle tick recovery at chunk boundaries. With optional [Distant Horizons](https://modrinth.com/mod/distanthorizons), settled high-altitude cruise temporarily reduces the vanilla render and requested view distance to 2 chunks. Slowing down, approaching terrain or leaving the vehicle restores the normal view without changing the saved setting. Server simulation tickets and the forward loading corridor remain active; this is not zero world generation.
+**Flight chunk handling:** the aircraft, Star Destroyer and Tesla Roadster mods include piloted-vehicle tick recovery at chunk boundaries. With optional [Distant Horizons](https://modrinth.com/mod/distanthorizons), settled high-altitude cruise temporarily reduces the vanilla render and requested view distance to 2 chunks. Slowing down, approaching terrain or leaving the vehicle restores the normal view without changing the saved setting. Server simulation tickets and the forward loading corridor remain active; this is not zero world generation.
 
 ## Cars
 
