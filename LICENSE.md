@@ -31,4 +31,4 @@ Where a mod includes a third-party 3D model or sound under a Creative Commons li
 
 ## Trademarks
 
-This is a non commercial fan project. All car names, logos, and brand names belong to their respective owners.
+This is a unofficial fan project. All car names, logos, and brand names belong to their respective owners.
