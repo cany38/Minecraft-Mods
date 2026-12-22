@@ -108,5 +108,5 @@ Every vehicle has a four-image gallery under [`gallery/`](gallery):
 
 - **Mod code, physics, shaders and packaging:** All Rights Reserved by [cany38](https://github.com/cany38). Free for personal play and social media videos/streams with a link to this repository; selling, reuploading or modifying the mod code, physics, shaders or packaging without permission is not allowed. See [LICENSE.md](LICENSE.md) for the full terms.
 - **Third-party 3D models and sounds:** each stays under its own Creative Commons license (CC BY 4.0, CC BY-NC-SA 4.0, CC0 1.0 or the author's own production), listed in each release's Credits and license section and in the jar's `MODEL-CREDITS.md`, `CREDITS.txt` and `SOUND-CREDITS.md`.
-- **Trademarks:** car, aircraft, and science-fiction names and logos belong to their respective owners. This is a non-commercial fan project.
+- **Trademarks:** car, aircraft, and science-fiction names and logos belong to their respective owners. This is a unofficial fan project.
 - **AI disclosure:** mod code and documentation were written with AI assistance (OpenCode) and reviewed, built and packaged by the author; third-party 3D models and recorded sounds keep the credits listed in each release.
