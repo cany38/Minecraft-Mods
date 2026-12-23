@@ -62,7 +62,7 @@ The cars have moving parts, working lights, a cockpit HUD and glossy paint that 
 
 | | Vehicle | Highlights | Minecraft 26.3 | Minecraft 1.21.11 |
 |---|---|---|---|---|
-| <img src="icons/stardestroyer.png" width="72" alt="Imperial II Star Destroyer"> | **Imperial II Star Destroyer** | 400 block hovering capital ship, 4 seats, 10,000 health, turbolasers, hyperspace jump | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
+| <img src="icons/stardestroyer.png" width="72" alt="Star Destroyer"> | **Star Destroyer** | 400 block hovering capital ship, 4 seats, 10,000 health, turbolasers, hyperspace jump | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
 | <img src="icons/aircraft-trio.png" width="110" alt="F-22 Raptor, F-16 Block 60 and B-2 Spirit"> | **Hypercar Aircraft** | B-2 Spirit, F-16 Block 60 and F-22 Raptor in one mod, all firing the same Missile | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
 
 ## Gallery
@@ -96,7 +96,7 @@ Every vehicle has its own photo folder under [`gallery/`](gallery).
 - [BMW M5 CS](gallery/bmwm5cs)
 - [Aston Martin Valhalla](gallery/valhalla)
 - [Bugatti Tourbillon](gallery/tourbillon)
-- [Imperial II Star Destroyer](gallery/stardestroyer)
+- [Star Destroyer](gallery/stardestroyer)
 - [Hypercar Aircraft](gallery/aircraft)
 
 ## Controls
