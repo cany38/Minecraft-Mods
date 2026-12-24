@@ -8,9 +8,9 @@ The cars have moving parts, working lights, a cockpit HUD and glossy paint that 
 
 ## Download
 
-| | Mod | What's inside | Minecraft 26.3 | Minecraft 1.21.11 |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mod | What's inside | Minecraft 26.3 | Minecraft 1.21.11 |
 |---|---|---|---|---|
-| <img src="icons/jesko.png" width="110" alt="Koenigsegg Jesko Attack"> | **Hypercars** | All [28 cars](#cars) in one jar, about 282 MB | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/cars-v1.0.0"><img src="https://img.shields.io/badge/26.3-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 26.3" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/cars-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 1.21.11" height="28"></a> |
+| <img src="icons/p1.png" width="110" alt="McLaren P1"> | **Hypercars** | All [28 cars](#cars) in one jar, about 282 MB | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/cars-v1.0.0"><img src="https://img.shields.io/badge/26.3-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 26.3" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/cars-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 1.21.11" height="28"></a> |
 | <img src="icons/aircraft-trio.png" width="110" alt="F-22 Raptor, F-16 Block 60 and B-2 Spirit"> | **Hypercar Aircraft** | [B-2 Spirit, F-16 Block 60 and F-22 Raptor](#aircraft-and-spacecraft), all firing the same Missile | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 26.3" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 1.21.11" height="28"></a> |
 | <img src="icons/stardestroyer.png" width="110" alt="Star Destroyer"> | **Star Destroyer** | The 400 block [Star Destroyer](vehicles/stardestroyer.md) | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-v1.0.0"><img src="https://img.shields.io/badge/26.3-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 26.3" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download for Minecraft 1.21.11" height="28"></a> |
 
@@ -39,7 +39,7 @@ The cars have moving parts, working lights, a cockpit HUD and glossy paint that 
 
 Every car is in the Hypercars jar. Details opens its photos, recipe, features and credits.
 
-| | Vehicle | Highlights | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Vehicle | Highlights | |
 |---|---|---|---|
 | <img src="icons/reventon.png" width="72" alt="Lamborghini Reventón"> | **Lamborghini Reventón** | 340 km/h, 6.5 L V12, 650 PS, 660 Nm, AWD | <a href="vehicles/reventon.md"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="Lamborghini Reventón details" height="28"></a> |
 | <img src="icons/p1.png" width="72" alt="McLaren P1"> | **McLaren P1** | 350 km/h, 3.8 L twin turbo hybrid V8, 916 PS, 900 Nm, RWD | <a href="vehicles/p1.md"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="McLaren P1 details" height="28"></a> |
@@ -72,7 +72,7 @@ Every car is in the Hypercars jar. Details opens its photos, recipe, features an
 
 ## Aircraft and spacecraft
 
-| | Vehicle | Highlights | |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Vehicle | Highlights | |
 |---|---|---|---|
 | <img src="gallery/aircraft/22.jpg" width="110" alt="F-22 Raptor"> | **F-22 Raptor** | 1,500 km/h, 1,700 km/h in a dive, 1 seat | <a href="vehicles/aircraft.md#f-22-raptor"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-22 Raptor details" height="28"></a> |
 | <img src="gallery/aircraft/02.jpg" width="110" alt="F-16 Block 60"> | **F-16 Block 60** | 1,050 km/h, 1,200 km/h in a dive, 2 seats, separate gunner HUD | <a href="vehicles/aircraft.md#f-16-block-60"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-16 Block 60 details" height="28"></a> |
