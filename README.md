@@ -6,6 +6,11 @@ The cars have moving parts, working lights, a cockpit HUD and glossy paint that 
 
 ![Minecraft Mods fleet](images/fleet-hero.jpg)
 
+<p>
+  <img src="gallery/aircraft/01.jpg" width="49%" alt="F-22 Raptor, F-16 Block 60 and B-2 Spirit flying at sunset">
+  <img src="images/cars-hero.jpg" width="49%" alt="Bugatti Bolide in front of a McLaren P1, Lamborghini Veneno, Ferrari LaFerrari and Aston Martin Valkyrie on a beach at sunset">
+</p>
+
 ## Download
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Mod | What's inside | Minecraft 26.3 | Minecraft 1.21.11 |
@@ -74,9 +79,9 @@ Every car is in the Hypercars jar. Details opens its photos, recipe, features an
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Vehicle | Highlights | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|---|
-| <img src="gallery/aircraft/22.jpg" width="110" alt="F-22 Raptor"> | **F-22 Raptor** | 1,500 km/h, 1,700 km/h in a dive, 1 seat | <a href="vehicles/aircraft.md#f-22-raptor"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-22 Raptor details" height="28"></a> |
-| <img src="gallery/aircraft/02.jpg" width="110" alt="F-16 Block 60"> | **F-16 Block 60** | 1,050 km/h, 1,200 km/h in a dive, 2 seats, separate gunner HUD | <a href="vehicles/aircraft.md#f-16-block-60"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-16 Block 60 details" height="28"></a> |
-| <img src="gallery/aircraft/21.jpg" width="110" alt="B-2 Spirit"> | **B-2 Spirit** | 1,050 km/h, 1,200 km/h in a dive, 3 seats | <a href="vehicles/aircraft.md#b-2-spirit"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="B-2 Spirit details" height="28"></a> |
+| <img src="icons/f22.png" width="72" alt="F-22 Raptor"> | **F-22 Raptor** | 1,500 km/h, 1,700 km/h in a dive, 1 seat | <a href="vehicles/aircraft.md#f-22-raptor"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-22 Raptor details" height="28"></a> |
+| <img src="icons/f16.png" width="72" alt="F-16 Block 60"> | **F-16 Block 60** | 1,050 km/h, 1,200 km/h in a dive, 2 seats, separate gunner HUD | <a href="vehicles/aircraft.md#f-16-block-60"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="F-16 Block 60 details" height="28"></a> |
+| <img src="icons/b2.png" width="72" alt="B-2 Spirit"> | **B-2 Spirit** | 1,050 km/h, 1,200 km/h in a dive, 3 seats | <a href="vehicles/aircraft.md#b-2-spirit"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="B-2 Spirit details" height="28"></a> |
 | <img src="icons/stardestroyer.png" width="72" alt="Star Destroyer"> | **Star Destroyer** | 400 block hovering capital ship, 4 seats, 10,000 health, turbolasers, hyperspace jump | <a href="vehicles/stardestroyer.md"><img src="https://img.shields.io/badge/DETAILS-0969da?style=for-the-badge" alt="Star Destroyer details" height="28"></a> |
 
 ## Controls
