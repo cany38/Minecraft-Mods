@@ -1,8 +1,8 @@
 # Minecraft Mods
 
-28 cars, two fighter jets, a stealth bomber and a Star Destroyer for **Minecraft 26.3 and 1.21.11 (Fabric)**. They come in three mods, so you download one jar for all the cars, one for the aircraft and one for the Star Destroyer.
+FULLY DRIVEABLE 28 cars, two fighter jets, a stealth bomber and a Star Destroyer for **Minecraft 26.3 and 1.21.11 (Fabric)**. They come in three mods, so you download one jar for all the cars, one for the aircraft and one for the Star Destroyer.
 
-The cars have moving parts, working lights, a cockpit HUD and glossy paint that looks good without shaders. They use GPU meshes with distance LODs. The aircraft have flight physics, landing gear that folds away, guided missiles and layered sounds.
+The cars have working lights, a cockpit HUD and glossy paint that looks good without shaders. They use advanced optimization metots to get the highest fps. Aircrafts have flight physics, landing gear that folds away, missiles and layered sounds.
 
 ![Minecraft Mods fleet](images/fleet-hero.jpg)
 
