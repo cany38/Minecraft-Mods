@@ -66,13 +66,42 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
 
 ## Aircraft and spacecraft
 
-| | Vehicle | Highlights | Minecraft 26.3 | Minecraft 1.21.11 |
-|---|---|---|---|---|
-| <img src="icons/stardestroyer.png" width="72" alt="Star Destroyer"> | **Star Destroyer** | 400 block hovering capital ship, 4 seats, 10,000 health, turbolasers, hyperspace jump | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
-| <img src="icons/sr71.png" width="72" alt="SR-71 Blackbird"> | **SR-71 Blackbird** | 3,540 km/h, 3,620 km/h in a dive, 3 seats | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
-| <img src="icons/f22.png" width="72" alt="F-22 Raptor"> | **F-22 Raptor** | 2,414 km/h, 2,480 km/h in a dive, 1 seat | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
-| <img src="icons/f16.png" width="72" alt="F-16 Block 60"> | **F-16 Block 60** | 2,120 km/h, 2,180 km/h in a dive, 2 seats, separate gunner HUD | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
-| <img src="icons/b2.png" width="72" alt="B-2 Spirit"> | **B-2 Spirit** | 1,010 km/h, 1,040 km/h in a dive, 3 seats | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a> | <a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a> |
+<table>
+  <thead>
+    <tr><th></th><th>Vehicle</th><th>Highlights</th><th>Minecraft 26.3</th><th>Minecraft 1.21.11</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="icons/stardestroyer.png" width="72" alt="Star Destroyer"></td>
+      <td><strong>Star Destroyer</strong></td>
+      <td>400 block hovering capital ship, 4 seats, 10,000 health, turbolasers, hyperspace jump</td>
+      <td><a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a></td>
+      <td><a href="https://github.com/cany38/Minecraft-Mods/releases/tag/stardestroyer-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a></td>
+    </tr>
+    <tr>
+      <td><img src="icons/sr71.png" width="72" alt="SR-71 Blackbird"></td>
+      <td><strong>SR-71 Blackbird</strong></td>
+      <td>3,540 km/h, 3,620 km/h in a dive, 3 seats</td>
+      <td rowspan="4"><a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-v1.0.0"><img src="https://img.shields.io/badge/26.3-0969da?style=for-the-badge&logo=github&logoColor=white" alt="26.3 release" height="28"></a></td>
+      <td rowspan="4"><a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.21.11-v1.0.0"><img src="https://img.shields.io/badge/1.21.11-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.21.11 release" height="28"></a></td>
+    </tr>
+    <tr>
+      <td><img src="icons/f22.png" width="72" alt="F-22 Raptor"></td>
+      <td><strong>F-22 Raptor</strong></td>
+      <td>2,414 km/h, 2,480 km/h in a dive, 1 seat</td>
+    </tr>
+    <tr>
+      <td><img src="icons/f16.png" width="72" alt="F-16 Block 60"></td>
+      <td><strong>F-16 Block 60</strong></td>
+      <td>2,120 km/h, 2,180 km/h in a dive, 2 seats, separate gunner HUD</td>
+    </tr>
+    <tr>
+      <td><img src="icons/b2.png" width="72" alt="B-2 Spirit"></td>
+      <td><strong>B-2 Spirit</strong></td>
+      <td>1,010 km/h, 1,040 km/h in a dive, 3 seats</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Gallery
 
