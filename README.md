@@ -143,10 +143,10 @@ Every vehicle has its own photo folder under [`gallery/`](gallery).
 | Key | Cars | Hypercar Aircraft | Star Destroyer |
 |---|---|---|---|
 | W / S | Throttle / brake | Throttle | Throttle / airbrake |
-| A / D | Steer | Steer and bank | Turn left / right |
-| Mouse | | Pitch and yaw | |
-| Space | Handbrake | Climb | Climb |
-| Shift | | Dive | Descend |
+| A / D | Steer | Steer on the ground | Turn left / right |
+| Mouse | | Climb, dive and turn | |
+| Space | Handbrake | | Climb |
+| Ctrl + Space | | | Descend |
 | Double tap W | | | Hyperspace jump map |
 | Left click | | Fire a missile | Turbolasers and the charged main laser |
 | Right click | | | Binoculars |
