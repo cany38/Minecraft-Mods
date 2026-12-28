@@ -25,11 +25,18 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [GeckoLib](https://modrinth.com/mod/geckolib) 5.4.5 or newer for every mod
 
+### Minecraft 1.20.1
+
+Only Hypercar Aircraft is out for this version.
+
+- [Fabric Loader](https://fabricmc.net/use/) 0.15.11 or newer and Java 17
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+
 ### Optional
 
 [Mod Menu](https://modrinth.com/mod/modmenu) adds a settings screen. [Iris](https://modrinth.com/mod/iris) with [Complementary Unbound](https://www.complementary.dev/shaders/) r5.10 gives you the ultra realistic paint on the mods that support it.
 
-> The B-2 Spirit, F-16 Block 60, F-22 Raptor and SR-71 Blackbird come in one **Hypercar Aircraft** jar in both versions. Their old separate releases are retired.
+> The B-2 Spirit, F-16 Block 60, F-22 Raptor and SR-71 Blackbird come in one **Hypercar Aircraft** jar in every version. Their old separate releases are retired.
 
 ## Cars
 
@@ -99,6 +106,10 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
       <td><img src="icons/b2.png" width="72" alt="B-2 Spirit"></td>
       <td><strong>B-2 Spirit</strong></td>
       <td>1,010 km/h, 1,040 km/h in a dive, 3 seats</td>
+    </tr>
+    <tr>
+      <td colspan="3">The four aircraft are also out for Minecraft 1.20.1</td>
+      <td colspan="2" align="center"><a href="https://github.com/cany38/Minecraft-Mods/releases/tag/aircraft-1.20.1-v1.0.0"><img src="https://img.shields.io/badge/1.20.1-0969da?style=for-the-badge&logo=github&logoColor=white" alt="1.20.1 release" height="28"></a></td>
     </tr>
   </tbody>
 </table>
