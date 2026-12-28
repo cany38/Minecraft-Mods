@@ -103,6 +103,8 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
   </tbody>
 </table>
 
+**Above 150 km/h the aircraft break the blocks in their path**, the ground included. Below that speed they just bump into them.
+
 ## Gallery
 
 Every vehicle has its own photo folder under [`gallery/`](gallery).
