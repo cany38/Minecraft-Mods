@@ -17,7 +17,7 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
 
 - [Fabric Loader](https://fabricmc.net/use/) 0.20.1 or newer and Java 25
 - [Fabric API](https://modrinth.com/mod/fabric-api)
-- [GeckoLib](https://modrinth.com/mod/geckolib) 5.5.7 or newer for the cars. Hypercar Aircraft and the Star Destroyer don't need it.
+- [GeckoLib](https://modrinth.com/mod/geckolib) 5.5.7 or newer for the cars. Realistic Fighter Jets and the Star Destroyer don't need it.
 
 ### Minecraft 1.21.11
 
@@ -27,7 +27,7 @@ The cars have working lights, a cockpit HUD and glossy paint that looks good wit
 
 ### Minecraft 1.20.1
 
-Only Hypercar Aircraft is out for this version.
+Only Realistic Fighter Jets is out for this version.
 
 - [Fabric Loader](https://fabricmc.net/use/) 0.15.11 or newer and Java 17
 - [Fabric API](https://modrinth.com/mod/fabric-api)
@@ -36,7 +36,7 @@ Only Hypercar Aircraft is out for this version.
 
 [Mod Menu](https://modrinth.com/mod/modmenu) adds a settings screen. [Iris](https://modrinth.com/mod/iris) with [Complementary Unbound](https://www.complementary.dev/shaders/) r5.10 gives you the ultra realistic paint on the mods that support it.
 
-> The B-2 Spirit, F-16 Block 60, F-22 Raptor and SR-71 Blackbird come in one **Hypercar Aircraft** jar in every version. Their old separate releases are retired.
+> The B-2 Spirit, F-16 Block 60, F-22 Raptor and SR-71 Blackbird come in one **Realistic Fighter Jets** jar in every version. Their old separate releases are retired.
 
 ## Cars
 
@@ -149,11 +149,11 @@ Every vehicle has its own photo folder under [`gallery/`](gallery).
 - [Bugatti Tourbillon](gallery/tourbillon)
 - [Lamborghini Aventador SVJ](gallery/svj)
 - [Star Destroyer](gallery/stardestroyer)
-- [Hypercar Aircraft](gallery/aircraft)
+- [Realistic Fighter Jets](gallery/aircraft)
 
 ## Controls
 
-| Key | Cars | Hypercar Aircraft | Star Destroyer |
+| Key | Cars | Realistic Fighter Jets | Star Destroyer |
 |---|---|---|---|
 | W / S | Throttle / brake | Throttle | Throttle / airbrake |
 | A / D | Steer | Steer on the ground | Turn left / right |
